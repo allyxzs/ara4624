@@ -1,0 +1,33 @@
+{
+ "n": 4624,
+ "name": "3D Printing Curator",
+ "function": "3d printing curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#5390d9",
+ "layout": "orbit",
+ "port": 46240,
+ "defaults": [
+  38.0,
+  9.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  28.5,
+  2.85,
+  29.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (printed parts)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 18 L96 38 V82 L60 102 L24 82 V38 Z\" fill=\"none\" stroke=\"#5390d9\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M24 38 L60 58 L96 38 M60 58 V102\" fill=\"none\" stroke=\"#5390d9\" stroke-width=\"5\" stroke-linejoin=\"round\"/></svg>"
+}
